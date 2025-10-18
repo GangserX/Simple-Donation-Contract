@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+artifacts/
+cache/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hardhat files
+coverage/
+coverage.json
+typechain/
+typechain-types/
+
+# Truffle
+.secret
